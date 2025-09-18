@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AIBI Center - مهاجرت و اقامت</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4ff;
+      direction: rtl;
+      padding: 20px;
+      color: #333;
+    }
+    /* هدر */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 30px;
+    }
+    .header img {
+      width: 60px;
+      height: 60px;
+      margin-left: 15px;
+    }
+    .brand {
+      font-size: 1.8em;
+      font-weight: 700;
+    }
+    .brand .a { color: #777; }
+    .brand .i1 { color: #1a73e8; }
+    .brand .b { color: #ff6600; }
+    .brand .i2 { color: #28a745; }
+    .brand .center { color: #000; }
+
+    /* عنوان بخش‌ها */
+    h1 {
+      text-align: center;
+      color: #1a73e8;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+    .section-title {
+      color: #1a73e8;
+      margin: 20px 0 10px 0;
+      font-size: 1.2em;
+      font-weight: 700;
+    }
+
+    /* کارت‌ها */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: right;
+      font-weight: 600;
+    }
+    .card img {
+      width: 40px;
+      height: 25px;
+      object-fit: cover;
+      vertical-align: middle;
+      margin-left: 10px;
+    }
+    .card p {
+      margin-top: 8px;
+      font-size: 0.9em;
+      color: #555;
+    }
+
+    /* مزایا */
+    .benefits {
+      list-style: none;
+      padding: 0;
+      margin-top: 10px;
+    }
+    .benefits li {
+      margin-bottom: 6px;
+    }
+
+    /* تماس */
+    .contact {
+      text-align: center;
+      margin-top: 30px;
+    }
+    .contact a {
+      display: inline-block;
+      background: #1a73e8;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .contact a:hover {
+      background: #1558b0;
+    }
+
+    @media(max-width: 600px){
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- هدر -->
+  <div class="header">
+    <img src="logo.png.png" alt="لوگوی AIBI"> <!-- لوگوی PNG خودتو جایگزین logo.png کن -->
+    <div class="brand">
+      <span class="a">A</span><span class="i1">I</span><span class="b">B</span><span class="i2">I</span>
+      <span class="center">Center</span>
+    </div>
+  </div>
+
+  <h1>🌍 مهاجرت و اقامت با ما ✨</h1>
+
+  <!-- کانادا -->
+  <div class="section-title">🇨🇦 کانادا</div>
+  <div class="grid">
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Canadian_passport_sample.jpg" alt="ویزای کانادا"> ✔️ ویزای 6 ماهه
+      <p>راهی سریع و مطمئن برای شروع زندگی در کانادا!</p>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Canadian_passport_sample.jpg" alt="اقامت کانادا"> ✔️ اقامت 5 ساله
+      <p>زندگی و کار راحت در کانادا، در دسترس شماست.</p>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Canadian_passport_sample.jpg" alt="اقامت دائم کانادا"> ✔️ اقامت دائم
+      <p>مسیر مطمئن به شهروندی کانادا برای شما!</p>
+    </div>
+  </div>
+
+  <!-- اروپا -->
+  <div class="section-title">🇪🇺 اروپا</div>
+  <div class="grid">
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Finland_passport_sample.jpg" alt="فنلاند"> 🇫🇮 اقامت 2 ساله استارتاپ
+      <p>استارتاپ خود را در اروپا با فنلاند آغاز کنید!</p>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Estonian_passport_sample.jpg" alt="استونی"> 🇪🇪 اقامت 4 ساله استارتاپ
+      <p>راهی سریع برای راه‌اندازی کسب و کار در اروپا.</p>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/c/c2/Dutch_passport_sample.jpg" alt="هلند"> 🇳🇱 اقامت 5 ساله استارتاپ
+      <p>کسب و کار خود را در هلند و مرکز اروپا توسعه دهید!</p>
+    </div>
+  </div>
+
+  <!-- کشورهای همسایه -->
+  <div class="section-title">🌐 کشورهای همسایه</div>
+  <div class="grid">
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Iraq_passport_sample.jpg" alt="عراق"> 🇮🇶 ویزای 1 ساله کاری
+      <p>فرصت شغلی و اقامت امن با ویزای کاری عراق.</p>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Qatar_passport_sample.jpg" alt="قطر"> 🇶🇦 اقامت 1 ساله تجاری
+      <p>توسعه کسب و کار بین‌المللی با اقامت تجاری قطر.</p>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Turkey_passport_sample.jpg" alt="ترکیه"> 🇹🇷 ویزای درمانی
+      <p>خدمات پزشکی و اقامت امن با ویزای درمانی ترکیه.</p>
+    </div>
+  </div>
+
+  <!-- ایران -->
+  <div class="section-title">🇮🇷 ایران</div>
+  <div class="grid">
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Iran_passport_sample.jpg" alt="ایران"> ویزای 1 ماهه
+      <p>سفر کوتاه و برنامه‌ریزی سریع برای مهاجرت شما.</p>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Iran_passport_sample.jpg" alt="ایران"> اقامت کاری 1 ساله
+      <p>فرصت شغلی و تجربه کاری مفید در ایران.</p>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Iran_passport_sample.jpg" alt="ایران"> اقامت تحصیلی 1 ساله
+      <p>مسیر ادامه تحصیل و فرصت‌های آموزشی عالی.</p>
+    </div>
+  </div>
+
+  <!-- مزایا -->
+  <div class="section-title">✅ مزایا (کانادا و اروپا)</div>
+  <ul class="benefits">
+    <li>🎓 تحصیل</li>
+    <li>💼 کار</li>
+    <li>🏥 درمان</li>
+    <li>🌟 تبدیل به اقامت دائم و شهروندی</li>
+  </ul>
+  <p>⚠️ اقامت ایران شامل مسیر شهروندی نیست.</p>
+
+  <!-- تماس -->
+  <div class="contact">
+    <h2>📞 راه‌های ارتباطی ما</h2>
+    <a href="https://aykalkaia-sudo.github.io/aibi/" target="_blank">برای ارتباط و مشاوره اینجا کلیک کنید</a>
+  </div>
+
+  <p style="margin-top:20px; font-weight:700; text-align:center;">
+    ✨ با ما، مهاجرت شما سریع، امن و مطمئن است!
+  </p>
+</body>
+</html>
